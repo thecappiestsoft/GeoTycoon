@@ -40,7 +40,7 @@ def main():
 
     html = re.sub(r'<link rel="icon" href="([^"]+)" type="image/svg\+xml">', icon_repl, html)
 
-    leftovers = re.findall(r'(?:src|href)="(?!data:|#)[^"]+"', html)
+    leftovers = re.findall(r'(?:src|href)="(?!data:|#|https?://)[^"]+"', html)
     if leftovers:
         sys.exit("Nie wstawiono: %s" % leftovers)
 
