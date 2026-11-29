@@ -38,7 +38,7 @@ $html = [regex]::Replace($html, '<link rel="icon" href="([^"]+)" type="image/svg
   "<link rel=`"icon`" href=`"data:image/svg+xml;base64,$b64`" type=`"image/svg+xml`">"
 })
 
-$left = [regex]::Matches($html, '(?:src|href)="(?!data:|#)[^"]+"')
+$left = [regex]::Matches($html, '(?:src|href)="(?!data:|#|https?://)[^"]+"')
 if ($left.Count -gt 0) { throw ("Nie wstawiono: " + (($left | ForEach-Object { $_.Value }) -join ", ")) }
 
 $banner = "<!-- GeoTycoon — wersja jednoplikowa (wygenerowana z projektu przez tools/build-single-html). © 2026 CappySoft.pl -->`n"
