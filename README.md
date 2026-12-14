@@ -1,5 +1,7 @@
 # GeoTycoon
 
+🌐 **Opis, zrzuty ekranu i wskazówki dla nauczycieli:** [GeoTycoon na CappySoft.pl](https://cappysoft.pl/2026/11/16/geotycoon/)
+
 Geograficzna gra strategiczna offline dla uczniów i nauczycieli geografii (klasy 6–8 i szkoła ponadpodstawowa).
 Gracz rozwija fikcyjne państwo przez 15 (lub 10) lat. Decyzje zależą od warunków geograficznych 12 regionów.
 
