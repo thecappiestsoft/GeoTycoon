@@ -168,8 +168,7 @@
         h("p", { class: "small muted" }, t("settings.saveHint")),
         h("div", { class: "row-btns" }, [
           h("button", { class: "btn btn-secondary", type: "button", disabled: !app.state, onclick: function () { app.exportSave(); } }, "⬇ " + t("settings.export")),
-          h("label", { class: "btn btn-secondary", for: "import-file", tabindex: 0, role: "button",
-            onkeydown: function (e) { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); fileInput.click(); } } }, "⬆ " + t("settings.import")),
+          h("button", { class: "btn btn-secondary", type: "button", onclick: function () { fileInput.click(); } }, "⬆ " + t("settings.import")),
           fileInput,
           h("button", { class: "btn btn-danger", type: "button", onclick: function () {
             D.openModal({ title: t("settings.resetTitle"), body: h("p", null, t("settings.resetText")),
