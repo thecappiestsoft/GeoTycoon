@@ -1,0 +1,10 @@
+/* cappy-a11y v1 – wspólna warstwa */
+.a11y-sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+h1:focus, h2:focus { outline: none; }
+.a11y-skok { position: fixed; left: 8px; top: 8px; z-index: 99; padding: 10px 16px; border-radius: 8px; background: #fff; color: #111; font-weight: 700; } .a11y-skok:not(:focus) { width: 1px; height: 1px; padding: 0; overflow: hidden; clip-path: inset(50%); }
+main:focus, [role=main]:focus { outline: none; }
+th { position: relative; }
+/* kontrast (1.4.3) */
+html[data-skin=diorama][data-theme=light] { --text-muted: #524a78; --primary: #5f3fe6; --good: #17653f; --bad: #a31330; } .bcard-disabled .bcard-head, .bcard-disabled .bcard-desc, .bcard-disabled .chips { opacity: 1; } .bcard-disabled { border-style: dashed; } [data-theme=light] .difficulty { color: #8a4300; } [data-theme=light] .btn-danger { color: #a31330; }
+/* 320 px (1.4.10) */
+@media (max-width: 400px) { .title { font-size: 2.2rem; } .menu-hero, .logo, .field, .field select, .field label { min-width: 0; max-width: 100%; overflow-wrap: anywhere; } .field select { width: 100%; } .app-header, .header-tools { flex-wrap: wrap; } .topbar { max-width: 100%; } .map-area { overflow: hidden; } .map, .map-svg { max-width: 100%; } }
