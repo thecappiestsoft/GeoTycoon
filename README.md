@@ -191,3 +191,9 @@ wymuszanie wydarzeń (T-09), skok do ostatniej tury (T-12), celowe uszkodzenie z
 - Dodatkowe budynki: farma wiatrowa (wykorzystuje `windPotential`) i kurort (reakcja na boom turystyczny).
 - Dodatkowe wydarzenia: emigracja, osuwisko, rekordowe zbiory (razem 13).
 - Tryb sandbox pominięty (opcjonalny w MVP).
+
+## Program na Windows, macOS i Linux
+
+Gotowe wersje, które działają bez internetu i przeglądarki, są w [wydaniach](https://github.com/thecappiestsoft/GeoTycoon/releases/latest). Nie mają płatnego podpisu, więc przy pierwszym uruchomieniu system pokaże ostrzeżenie.
+
+Buduje je GitHub Actions z folderu [`desktop/`](desktop): podnieś wersję w `desktop/package.json`, scal zmianę i dodaj tag z tym samym numerem, np. `v1.0.1`. Paczki trafią do szkicu wydania.
